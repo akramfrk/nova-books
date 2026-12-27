@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA Books — Stories Worth Getting Lost In</title>
+  <meta name="description" content="NOVA Books is an independent online bookstore. Browse fiction, science, technology, business, personal development and history.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">NOVA <span>Books</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="main-nav" aria-label="Toggle navigation menu">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#top">Home</a>
+        <a href="#catalog">Explore Books</a>
+        <a href="#catalog">Categories</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="header-search-btn" type="button" aria-label="Search books">Search</button>
+        <button class="icon-btn" id="cart-open-btn" type="button" aria-label="Open shopping cart">Cart <span class="cart-count" id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Independent Bookstore · Est. 2024</p>
+          <h1 id="hero-heading">Stories Worth Getting Lost In.</h1>
+          <p class="lead">From landmark fiction and modern science to the books that build companies and change minds — a carefully chosen shelf, delivered to your door.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#catalog">Explore Collection</a>
+            <a class="btn btn-secondary" href="#featured">Discover Bestsellers</a>
+          </div>
+          <div class="hero-stats" aria-label="Bookstore highlights">
+            <div><strong>24+</strong><span>Curated titles</span></div>
+            <div><strong>6</strong><span>Categories</span></div>
+            <div><strong>48h</strong><span>Fast delivery</span></div>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=90&w=1600&auto=format&fit=crop" alt="Rows of bookshelves in a grand library reading room">
+          <figcaption class="hero-caption"><strong>This week's shelf:</strong> staff picks from the reading room, including new arrivals in fiction and history.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Featured books -->
+    <section class="section alt" id="featured" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Hand-picked</p>
+            <h2 id="featured-heading">Featured Books</h2>
+            <p>Four titles our booksellers keep pressing into everyone's hands.</p>
+          </div>
+        </div>
+        <div class="book-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The full shelf</p>
+            <h2 id="catalog-heading">Explore Books</h2>
+            <p>Search by title or author, or filter by category.</p>
+          </div>
+        </div>
+
+        <form class="filters" id="filters" aria-label="Search and filter books" onsubmit="return false">
+          <div class="field">
+            <label for="search-input">Search by title or author</label>
+            <input type="search" id="search-input" placeholder="e.g. Hawking or Atomic Habits" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="category-select">Category</label>
+            <select id="category-select">
+              <option value="All">All categories</option>
+              <option value="Fiction">Fiction</option>
+              <option value="Science">Science</option>
+              <option value="Technology">Technology</option>
+              <option value="Business">Business</option>
+              <option value="Personal Development">Personal Development</option>
+              <option value="History">History</option>
+            </select>
+          </div>
+          <button class="clear-btn" id="clear-filters" type="button">Clear filters</button>
+        </form>
+
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <p id="catalog-status" role="status"></p>
+        <div class="book-grid catalog" id="catalog-grid"></div>
+        <div class="no-results hidden" id="no-results">
+          <h3>No books match your search</h3>
+          <p>Try a different title or author, or clear the filters to see the full shelf.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section alt" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About NOVA Books</p>
+          <h2 id="about-heading">A small bookstore with strong opinions.</h2>
+          <p>NOVA Books began as a single reading room and a stubborn belief: fewer, better books beat an endless catalogue. Every title on our shelves is read and argued over by our booksellers before it earns its place.</p>
+          <p>We stock the modern canon across six shelves — fiction, science, technology, business, personal development and history — and we ship anywhere with the same care we wrap a gift for a friend.</p>
+          <div class="values">
+            <div class="value"><strong>Read before stocked</strong><span>Every title is finished, debated and vouched for by staff.</span></div>
+            <div class="value"><strong>Independent spirit</strong><span>Editorial picks over algorithms, always.</span></div>
+            <div class="value"><strong>Fair prices</strong><span>Honest pricing with no invented discounts.</span></div>
+            <div class="value"><strong>Reader community</strong><span>Monthly reading circles, online and in person.</span></div>
+          </div>
+        </div>
+        <aside class="newsletter" aria-labelledby="newsletter-heading">
+          <h2 id="newsletter-heading">The Sunday Shelf</h2>
+          <p>One thoughtful email a week: three books worth your time, one passage worth rereading, and zero noise.</p>
+          <form id="newsletter-form" novalidate>
+            <label class="visually-hidden" for="newsletter-email">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="form-msg" id="newsletter-msg" role="status"></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>NOVA Books</h3>
+          <p>Stories worth getting lost in. An independent online bookstore.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h3>Browse</h3>
+          <a href="#top">Home</a>
+          <a href="#featured">Featured Books</a>
+          <a href="#catalog">Explore Books</a>
+          <a href="#about">About</a>
+        </nav>
+        <nav aria-label="Categories">
+          <h3>Categories</h3>
+          <a href="#catalog">Fiction</a>
+          <a href="#catalog">Science</a>
+          <a href="#catalog">Technology</a>
+          <a href="#catalog">History</a>
+        </nav>
+        <div>
+          <h3>Follow us</h3>
+          <a href="#" aria-label="NOVA Books on Instagram">Instagram</a>
+          <a href="#" aria-label="NOVA Books on X">X</a>
+          <a href="#" aria-label="NOVA Books on Facebook">Facebook</a>
+          <a href="#" aria-label="NOVA Books on YouTube">YouTube</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NOVA Books. Built for the NOVA 2.0 performance workshop.</span>
+        <span>Static demo — no real checkout.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay hidden" id="cart-overlay"></div>
+  <aside class="cart-drawer hidden" id="cart-drawer" aria-labelledby="cart-heading" role="dialog" aria-modal="true">
+    <div class="cart-head">
+      <h2 id="cart-heading">Your Cart</h2>
+      <button class="icon-btn" id="cart-close" type="button" aria-label="Close cart">✕ Close</button>
+    </div>
+    <div class="cart-items">
+      <p class="cart-empty hidden" id="cart-empty">Your cart is empty.<br>Browse the shelf and add something worth reading.</p>
+      <div id="cart-items"></div>
+    </div>
+    <div class="cart-foot">
+      <div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+      <button class="btn btn-primary checkout-btn" type="button" id="checkout-btn">Checkout (demo)</button>
+    </div>
+  </aside>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/books.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
