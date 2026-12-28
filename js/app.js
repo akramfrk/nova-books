@@ -21,7 +21,7 @@ function bookCard(book) {
   const rating = book.rating ? '<span class="rating">★ ' + book.rating.toFixed(1) + "</span>" : "";
   return (
     '<article class="book-card">' +
-      '<div class="cover"><img src="' + escapeHtml(book.cover) + '" width="400" height="600" loading="lazy" alt="Cover of ' + escapeHtml(book.title) + ' by ' + escapeHtml(book.author) + '"></div>' +
+      '<div class="cover"><img src="' + escapeHtml(book.cover) + '" alt="Cover of ' + escapeHtml(book.title) + ' by ' + escapeHtml(book.author) + '"></div>' +
       '<div class="book-body">' +
         '<p class="book-category">' + escapeHtml(book.category) + "</p>" +
         "<h3>" + escapeHtml(book.title) + "</h3>" +
@@ -177,6 +177,11 @@ function clearFilters() {
 }
 
 async function init() {
+  // Hero image URL is applied from JS (stored in data-src in the markup)
+  const heroImg = document.getElementById("hero-img");
+  if (heroImg && heroImg.dataset.src) {
+    heroImg.src = heroImg.dataset.src;
+  }
   // Mobile navigation
   const toggle = document.getElementById("nav-toggle");
   const nav = document.getElementById("main-nav");
@@ -192,11 +197,7 @@ async function init() {
   });
 
   // Search + filtering: re-render the catalog on every change
-  let searchTimer;
-  document.getElementById("search-input").addEventListener("input", function () {
-    clearTimeout(searchTimer);
-    searchTimer = setTimeout(renderCatalog, 250);
-  });
+  document.getElementById("search-input").addEventListener("input", renderCatalog);
   document.getElementById("category-select").addEventListener("change", renderCatalog);
   document.getElementById("clear-filters").addEventListener("click", clearFilters);
 

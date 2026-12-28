@@ -7,7 +7,7 @@
       "description": "Between life and death there is a library, and within that library the shelves go on forever. Every book provides a chance to try another life Nora could have lived.",
       "price": 16.99,
       "category": "Fiction",
-      "cover": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.3,
       "featured": true
     },
@@ -18,7 +18,7 @@
       "description": "Klara, an Artificial Friend with outstanding observational qualities, watches the world from a shop window and hopes a customer will choose her.",
       "price": 18.99,
       "category": "Fiction",
-      "cover": "https://images.unsplash.com/photo-1509266272358-7701da638078?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1509266272358-7701da638078?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.2,
       "featured": false
     },
@@ -29,7 +29,7 @@
       "description": "Sam and Sadie meet in a hospital game room and build a legendary creative partnership — and a complicated friendship — across thirty years of game design.",
       "price": 19.99,
       "category": "Fiction",
-      "cover": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.6,
       "featured": true
     },
@@ -40,7 +40,7 @@
       "description": "A breathtaking retelling of the Iliad through the eyes of Patroclus, following his deep bond with the golden warrior Achilles to the gates of Troy.",
       "price": 17.5,
       "category": "Fiction",
-      "cover": "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.8,
       "featured": false
     },
@@ -51,7 +51,7 @@
       "description": "Hawking explores the nature of the universe, from the Big Bang to black holes, in one of the landmark volumes of twentieth-century science writing.",
       "price": 18.0,
       "category": "Science",
-      "cover": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.7,
       "featured": true
     },
@@ -62,7 +62,7 @@
       "description": "What is the universe telling us? Tyson brings the universe down to Earth in this gripping, accessible tour of the cosmos in 142 pages.",
       "price": 15.99,
       "category": "Science",
-      "cover": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.5,
       "featured": false
     },
@@ -73,7 +73,7 @@
       "description": "A magnificent history of the gene, from Darwin to modern genetics, woven with the author's own family story and the future of human inheritance.",
       "price": 21.0,
       "category": "Science",
-      "cover": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.6,
       "featured": false
     },
@@ -84,7 +84,7 @@
       "description": "Sagan's classic voyage through space and time examines our origins and our place in a vast, knowable universe made of star-stuff.",
       "price": 20.0,
       "category": "Science",
-      "cover": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.8,
       "featured": false
     },
@@ -95,7 +95,7 @@
       "description": "A handbook of agile software craftsmanship. Martin presents principles, patterns and practices for writing code that is readable, testable and reusable.",
       "price": 34.99,
       "category": "Technology",
-      "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.6,
       "featured": false
     },
@@ -106,7 +106,7 @@
       "description": "The modern application is built on data systems: databases, caches, search indexes and stream processors. This book is the guide to how they really work.",
       "price": 44.99,
       "category": "Technology",
-      "cover": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.9,
       "featured": false
     },
@@ -117,7 +117,7 @@
       "description": "From career advice to advanced technical challenges, this influential guide has taught generations of programmers to take responsibility for their craft.",
       "price": 39.99,
       "category": "Technology",
-      "cover": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.7,
       "featured": false
     },
@@ -128,7 +128,7 @@
       "description": "The most comprehensive introduction to the field, covering agents, search, machine learning, robotics and language — and the ethics of building intelligent systems.",
       "price": 59.99,
       "category": "Technology",
-      "cover": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.7,
       "featured": false
     },
@@ -139,7 +139,7 @@
       "description": "How today's startups succeed: continuous innovation, radical experimentation and validated learning turn ideas into products customers actually want.",
       "price": 24.99,
       "category": "Business",
-      "cover": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.3,
       "featured": false
     },
@@ -150,7 +150,7 @@
       "description": "Notes on startups and how to build the future. Thiel argues that progress comes from monopoly — creating something entirely new, not copying what works.",
       "price": 27.0,
       "category": "Business",
-      "cover": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.5,
       "featured": false
     },
@@ -161,7 +161,7 @@
       "description": "Why some companies make the leap to excellence and others don't. A five-year study of 1,435 companies and the disciplined people, thought and action behind the results.",
       "price": 28.99,
       "category": "Business",
-      "cover": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.4,
       "featured": false
     },
@@ -172,7 +172,7 @@
       "description": "Questions the growth-at-all-costs pursuit and offers a practical path to building a small, profitable business centred on work you actually want to do.",
       "price": 22.99,
       "category": "Business",
-      "cover": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.2,
       "featured": false
     },
@@ -183,7 +183,7 @@
       "description": "Tiny changes, remarkable results. A proven framework for building good habits and breaking bad ones by getting 1% better every day.",
       "price": 18.99,
       "category": "Personal Development",
-      "cover": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.8,
       "featured": true
     },
@@ -194,7 +194,7 @@
       "description": "Rules for focused success in a distracted world, and why the ability to concentrate deeply on cognitively demanding tasks is becoming rarer — and more valuable.",
       "price": 19.99,
       "category": "Personal Development",
-      "cover": "https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.6,
       "featured": false
     },
@@ -205,7 +205,7 @@
       "description": "The private notebooks of a Roman emperor — timeless Stoic reflections on resilience, humility and living in accordance with nature, in Gregory Hays' translation.",
       "price": 14.99,
       "category": "Personal Development",
-      "cover": "https://images.unsplash.com/photo-1511108690759-009324a90311?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1511108690759-009324a90311?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.7,
       "featured": false
     },
@@ -216,7 +216,7 @@
       "description": "Nobel laureate Kahneman reveals the two systems that drive the way we think: fast, intuitive judgement and slow, logical deliberation.",
       "price": 19.99,
       "category": "Personal Development",
-      "cover": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.4,
       "featured": false
     },
@@ -227,7 +227,7 @@
       "description": "How an insignificant ape came to rule the planet — and what money, empire and religion have to do with it. One hundred thousand years of human history in one gripping narrative.",
       "price": 22.99,
       "category": "History",
-      "cover": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.7,
       "featured": false
     },
@@ -238,7 +238,7 @@
       "description": "American history told from the perspective of those usually left out — workers, women, immigrants and minorities — since Columbus's arrival.",
       "price": 24.0,
       "category": "History",
-      "cover": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.6,
       "featured": false
     },
@@ -249,7 +249,7 @@
       "description": "A major reassessment of world history placing the East — Persia, the steppes and the roads between them — at the centre of the story.",
       "price": 21.99,
       "category": "History",
-      "cover": "https://images.unsplash.com/photo-1521056787327-165dc2a32836?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1521056787327-165dc2a32836?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.5,
       "featured": false
     },
@@ -260,7 +260,7 @@
       "description": "Why did history unfold so differently on different continents? Diamond's Pulitzer Prize-winning answer looks to geography, agriculture and environment.",
       "price": 20.99,
       "category": "History",
-      "cover": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=640&auto=format&fit=crop",
+      "cover": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=100&w=2400&auto=format&fit=crop",
       "rating": 4.3,
       "featured": false
     }
