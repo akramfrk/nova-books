@@ -177,6 +177,11 @@ function clearFilters() {
 }
 
 async function init() {
+  // Hero image URL is applied from JS (stored in data-src in the markup)
+  const heroImg = document.getElementById("hero-img");
+  if (heroImg && heroImg.dataset.src) {
+    heroImg.src = heroImg.dataset.src;
+  }
   // Mobile navigation
   const toggle = document.getElementById("nav-toggle");
   const nav = document.getElementById("main-nav");
@@ -232,4 +237,9 @@ async function init() {
   }
 }
 
-init();
+// Scripts are loaded in <head> without defer, so wait for the DOM if needed.
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", init);
+} else {
+  init();
+}

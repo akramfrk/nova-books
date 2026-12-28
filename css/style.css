@@ -1,13 +1,13 @@
 /* NOVA Books — baseline (intentionally unoptimized, see workshop/PERFORMANCE_ISSUES.md) */
 :root{
-  --bg:#faf6ef; --surface:#fffdf8; --ink:#24211c; --muted:#6f675c;
-  --accent:#b54e14; --accent-dark:#8f3d0d; --line:#e5dcc9; --gold:#c8a24a;
+  --bg:#faf6ef; --surface:#fffdf8; --ink:#24211c; --muted:#b3a284;
+  --accent:#cb7a33; --accent-dark:#a85e24; --line:#e5dcc9; --gold:#c8a24a;
   --max:1200px; --radius:10px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin-top:0}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin-top:0}
 a{color:inherit}
 button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -42,7 +42,7 @@ button{font:inherit;cursor:pointer}
 .hero-stats strong{display:block;font-family:Georgia,serif;font-size:1.4rem}
 .hero-stats span{color:var(--muted);font-size:.85rem}
 .hero-visual{background:#e9dfca;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(60,45,20,.12)}
-.hero-visual img{width:100%;height:auto;display:block}
+.hero-visual img{width:100%;height:400px;display:block}
 .hero-caption{padding:14px 20px;font-size:.9rem;color:var(--muted);background:var(--surface)}
 .hero-caption strong{color:var(--ink)}
 
@@ -89,7 +89,7 @@ button{font:inherit;cursor:pointer}
 .value strong{display:block;margin-bottom:4px}
 .value span{color:var(--muted);font-size:.9rem}
 .newsletter{background:#2b2620;color:#f4eee1;border-radius:var(--radius);padding:36px}
-.newsletter h2{color:#fff}
+.newsletter h4{color:#fff;font-size:1.6rem}
 .newsletter p{color:#cfc6b4}
 .newsletter form{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .newsletter input{flex:1;min-width:220px;padding:12px;border-radius:8px;border:none;font:inherit}
